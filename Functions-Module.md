@@ -1,6 +1,9 @@
-## Functions Module
-
 Currently the only module, provides all functions in the library.
+
+## How to Import
+```python
+from zcscommonlib import functions
+```
 
 
 ### Haversine - functions.haversine()
@@ -20,6 +23,19 @@ meters.
 #### Returns
 The distance in meters between the two sets of coordinates.
 
+#### Example
+```python
+# Imports
+from zcscommonlib import functions
+
+# Main program logic
+distance = functions.haversine(52.370216, 4.895168, 52.520008, 13.404954)
+
+print(distance)
+
+# Output: 945793.4375088713
+```
+
 ### Month - functions.month()
 
 ---
@@ -31,6 +47,19 @@ Takes an input of an integer and returns a string of the month of that number.
 
 #### Returns
 The month's name in string format.
+
+#### Example
+```python
+# Imports
+from zcscommonlib import functions
+
+# Main program logic
+month = functions.month(5)
+
+print(month)
+
+# Output: May
+```
 
 ### Input Verify - functions.inputverify()
 
