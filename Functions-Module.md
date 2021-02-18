@@ -6,7 +6,7 @@ from zcscommonlib import functions
 ```
 
 
-### Haversine - functions.haversine()
+### Haversine (Great Circle Distance) - functions.great_circle()
 
 ---
 #### Purpose 
@@ -29,11 +29,11 @@ The distance in meters between the two sets of coordinates.
 from zcscommonlib import functions
 
 # Main program logic
-distance = functions.haversine(52.370216, 4.895168, 52.520008, 13.404954)
+distance = functions.great_circle(52.370216, 4.895168, 52.520008, 13.404954)
 
 print(distance)
 
-# Output: 945793.4375088713
+# Output: 947546.2822650459
 ```
 
 ### Month - functions.month()
