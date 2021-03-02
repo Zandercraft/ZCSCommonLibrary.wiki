@@ -4,7 +4,7 @@ from zcscommonlib import zcsmath
 ```
 
 
-### Haversine (Great Circle Distance) - functions.great_circle()
+### Haversine (Great Circle Distance) - zcsmath.great_circle()
 
 ---
 #### Purpose 
@@ -24,10 +24,10 @@ The distance in meters between the two sets of coordinates.
 #### Example
 ```python
 # Imports
-from zcscommonlib import functions
+from zcscommonlib import zcsmath
 
 # Main program logic
-distance = functions.great_circle(52.370216, 4.895168, 52.520008, 13.404954)
+distance = zcsmath.great_circle(52.370216, 4.895168, 52.520008, 13.404954)
 
 print(distance)
 
