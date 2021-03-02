@@ -1,5 +1,3 @@
-Currently the only module, provides all functions in the library.
-
 ## How to Import
 ```python
 from zcscommonlib import functions
