@@ -29,7 +29,7 @@ print(month)
 # Output: May
 ```
 
-### Input Verify - functions.inputverify()
+### Typed Input - functions.typedinput()
 
 ---
 #### Purpose 
