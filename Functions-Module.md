@@ -44,6 +44,19 @@ message and error message.
 #### Returns
 The input provided from the user in the desired format.
 
+#### Example
+```python
+# Imports
+from zcscommonlib import functions
+
+# Main program logic
+userInput = functions.typed_input("int", "Please input an integer to multiply by 11: ", "This is not a valid integer.")
+# User input: "Please input an integer to multiply by 11: 5"
+print(str(userInput * 11))
+
+# Output: 55
+```
+
 ### Random Value - functions.random_value()
 
 ---
