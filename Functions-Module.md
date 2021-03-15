@@ -92,6 +92,39 @@ else:
 # Output: Therefore, your input is a palindrome.
 ```
 
+### Palindromes - functions.palindromes()
+
+---
+#### Purpose 
+Takes an input, in the form of a string, and checks how many palindromes are in it. Also returns an array of those palindromes.
+#### Args
+**input_str (str)**: A string you want to check.<br />
+
+#### Returns
+Returns an integer of how many palindromes are in the string and an array of all of the palindromes in the provided string in the following format:
+```(int, [str, str2...])```
+
+#### Example
+```python
+# Imports
+from zcscommonlib import functions
+
+# Main program logic
+inputWord = functions.typed_input("str", "Please provide a word to check if it is a palindrome: ", "This is not a valid input.")
+# User input: "Please provide a word to check if it is a palindrome: Racecar"
+
+isPalindrome, reversedStr = functions.palindrome(inputWord, True) == (True, 'racecaR')
+
+print(inputWord + " in reverse is " + reversedStr + ".")
+# Check if the word was a palindrome.
+if isPalindrome:
+    print("Therefore, your input is a palindrome.")
+else:
+    print("Therefore, your input is not a palindrome.")
+# Output: Racecar in reverse is racecaR.
+# Output: Therefore, your input is a palindrome.
+```
+
 ### Random Value - functions.random_value()
 
 ---
