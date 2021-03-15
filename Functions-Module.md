@@ -110,19 +110,20 @@ Returns an integer of how many palindromes are in the string and an array of all
 from zcscommonlib import functions
 
 # Main program logic
-inputWord = functions.typed_input("str", "Please provide a word to check if it is a palindrome: ", "This is not a valid input.")
-# User input: "Please provide a word to check if it is a palindrome: Racecar"
+inputStr = functions.typed_input("str", "Please provide a sentence to check for palindromes: ", "This is not a valid input.")
+# User input: "Please provide a sentence to check for palindromes: The racecar drives around madam as she talks to her mom."
 
-isPalindrome, reversedStr = functions.palindrome(inputWord, True) == (True, 'racecaR')
+palindrome_amount, palindromes = functions.palindromes(inputStr)
 
-print(inputWord + " in reverse is " + reversedStr + ".")
-# Check if the word was a palindrome.
-if isPalindrome:
-    print("Therefore, your input is a palindrome.")
+if palindrome_amount == 1:
+    print("There is one palindrome in the sentence you provided. It is \"" + palindromes[0] + "\".")
+elif palindrome_amount > 0:
+    print("There are " + str(palindrome_amount) + " palindromes in the sentence you provided. They are \""
+          + str(palindromes) + "\".")
 else:
-    print("Therefore, your input is not a palindrome.")
-# Output: Racecar in reverse is racecaR.
-# Output: Therefore, your input is a palindrome.
+    print("There are no palindromes in that sentence.")
+
+# Output: There are 3 palindromes in the sentence you provided. They are "['racecar', 'madam', 'mom']"
 ```
 
 ### Random Value - functions.random_value()
