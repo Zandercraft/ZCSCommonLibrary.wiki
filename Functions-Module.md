@@ -55,3 +55,17 @@ Takes an array and returns a random value from it.
 
 #### Returns
 A random value from the array
+
+#### Example
+```python
+# Imports
+from zcscommonlib import functions
+
+# Main program logic
+myArray = ['value1', 'value2', 'value3']
+randomArrayValue = functions.random_value(myArray)
+
+print(randomArrayValue)
+
+# Output: value2
+```
