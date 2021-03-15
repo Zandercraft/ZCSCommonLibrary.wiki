@@ -43,3 +43,15 @@ message and error message.
 
 #### Returns
 The input provided from the user in the desired format.
+
+### Random Value - functions.random_value()
+
+---
+#### Purpose 
+Takes an array and returns a random value from it.
+
+#### Args
+**array (list)**: An array to retrieve the value from.<br />
+
+#### Returns
+A random value from the array
