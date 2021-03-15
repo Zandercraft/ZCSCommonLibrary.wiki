@@ -1,1 +1,1 @@
-_Software by [Zandercraft](https://zandercraft.ca)._
+_Software by [Zandercraft](https://zandercraft.ca). Thank you for using the ZCS Common Library!_
