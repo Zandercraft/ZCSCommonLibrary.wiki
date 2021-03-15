@@ -57,6 +57,40 @@ print(str(userInput * 11))
 # Output: 55
 ```
 
+### Palindrome - functions.palindrome()
+
+---
+#### Purpose 
+Takes an input, in the form of a string, and checks if it is a palindrome.
+
+#### Args
+**input_str (str)**: A string you want to check.<br />
+**is_word (bool)**: Is the value a single word?<br />
+
+#### Returns
+Returns a boolean of if the word/string is a palindrome and a string of the word reversed (only if `is_word` is set to `True`) in the following format:
+```(bool, str)```
+
+#### Example
+```python
+# Imports
+from zcscommonlib import functions
+
+# Main program logic
+inputWord = functions.typed_input("str", "Please provide a word to check if it is a palindrome: ", "This is not a valid input.")
+# User input: "Please provide a word to check if it is a palindrome: Racecar"
+
+isPalindrome, reversedStr= functions.palindrome(inputWord, True) == (True, 'racecaR')
+
+print(inputWord + " in reverse is " + reversedStr + ".")
+# Check if the word was a palindrome.
+if isPalindrome:
+    print("Therefore, your input is a palindrome.")
+else:
+    print("Therefore, your input is not a palindrome.")
+# Output: 55
+```
+
 ### Random Value - functions.random_value()
 
 ---
